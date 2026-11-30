@@ -59,9 +59,8 @@ weight = 100 # Order that this section will appear.
 
 {{< figure library="true" src="2017.jpeg" title=" " lightbox="true" >}}
 
-*Descrição*
-
 {{% staticref "files/libro_2019.pdf" "newtab" %}}Livro de Resumos{{% /staticref %}}
+
 
 ## **II workshop da Rede colaborativa em Ecologia Microbiana Aquática na América Latina (µSudAqua)**
 
@@ -71,17 +70,12 @@ weight = 100 # Order that this section will appear.
 
 {{< figure library="true" src="2019.jpg" title=" " lightbox="true" >}}
 
-*Descrição*
-
 {{% staticref "files/libro_2019.pdf" "newtab" %}}Livro de Resumos{{% /staticref %}}
 
 
 ## **workshop virtual da Rede colaborativa em Ecologia Microbiana Aquática na América Latina (µSudAqua)**
 
 *Data*: 21 a 22 de outubro de 2021
-
-
-*Descrição*
 
 {{% staticref "files/libro_2021.pdf" "newtab" %}}Livro de Resumos{{% /staticref %}}
 
@@ -94,21 +88,40 @@ weight = 100 # Order that this section will appear.
 
 {{< figure library="true" src="2022.jpg" title=" " lightbox="true" >}}
 
-*Descrição*
-
 {{% staticref "files/libro_2022.pdf" "newtab" %}}Livro de Resumos{{% /staticref %}}
 
 
-# Próximo Evento
 ## **IV workshop da Rede colaborativa em Ecologia Microbiana Aquática na América Latina (µSudAqua)**
 
-
-*Data*: 28 de outubro e 1º de novembro de 2024
+*Data*: 28 de outubro a 1º de novembro de 2024
 
 *Local*: Buenos Aires, Argentina
 
 {{< figure library="true" src="2024.jpg" title=" " lightbox="true" >}}
 
-*Descrição*
-
 {{% staticref "files/libro_2024.pdf" "newtab" %}}Livro de Resumos{{% /staticref %}}
+
+
+## **V workshop da Rede colaborativa em Ecologia Microbiana Aquática na América Latina (µSudAqua)**
+
+*Data*: 23 a 27 de novembro de 2026
+
+*Local*: São Leopoldo - RS, Brasil
+
+{{< figure library="true" src="2026.jpg" title=" " lightbox="true" >}}
+
+{{% staticref "files" "newtab" %}}Livro de Resumos{{% /staticref %}}
+
+
+## Próximo encontro
+
+Em 2027, a Rede comemora 10 anos!
+
+Uma década de encontros, ciência e muitas histórias compartilhadas.
+
+E para celebrar essa marca, nosso próximo encontro será realizado onde tudo começou.
+
+Nos vemos no Uruguai!
+
+**Mais detalhes em breve**
+
