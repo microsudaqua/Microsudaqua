@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Sedes de Gobierno - América del Sur</title>
+  <title>Rede de Observatórios µSudAqua</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Leaflet -->
@@ -67,85 +67,112 @@
         nome: "South Atlântic Microbial Observatory - SAMO",
         coords: [-34.87583333, -54.50638889],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/samo/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"blue"
       },
       {
         nome: "Broa Microbial Observatory - BroaMO",
         coords: [-22.213775, -47.87960278],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/broamo/",
-        imagem: "/img/BroaMO.jpg"
+        imagem: "/img/BroaMO.jpg",
+	cor:"blue"
       },
       {
         nome: "Las Grutas Microbial Observatory - LG",
         coords: [-40.872, -65.07783333],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/bsa_lg_rn/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Bahía San Antonio Microbial Observatory - BSA",
         coords: [-40.72966667, -64.9125],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/bsa_lg_rn/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Mouth of Río Negro Microbial Observatory - RN",
         coords: [-41.10013889, -62.78513611],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/bsa_lg_rn/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Río Luján Microbial Observatory - LJ",
         coords: [-34.56769444, -59.12435556],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/lj/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Golfo Nuevo Microbial Observatory - GN",
         coords: [-42.79433333, -64.93872222],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/gn/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Golfo de Nicoya Microbial Observatory - CR",
         coords: [10.063478, -84.971044],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/cr/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Chascomús Microbial Observatory - CH",
         coords: [-35.59035, -58.02825833],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/ch/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Él Trebol Microbial Observatory - TR",
         coords: [-41.07045, -71.49383611],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/tr/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "San Francisco stream Microbial Observatory - SF",
         coords: [-34.81552778, -58.35813333],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/sf/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Negro stream Microbial Observatory - NE",
         coords: [-41.21055833, -71.81734167],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/ne/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       },
       {
         nome: "Blanco stream Microbial Observatory - BL",
         coords: [-41.20927222, -71.81693611],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/bl/",
-        imagem: "/img/imagem.jpg"
+        imagem: "/img/imagem.jpg",
+	cor:"red"
       }
     ];
 
     // Cria os marcadores e popups
-    edificios.forEach(edificio => {
-      const marker = L.marker(edificio.coords).addTo(map);
+edificios.forEach(edificio => {
+
+      const marker = L.marker(edificio.coords, {
+    	icon: L.icon({
+      	iconUrl: edificio.cor === "red"
+        	? "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-red.png"
+        	: "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-blue.png",
+
+      		shadowUrl: "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png",
+
+      		iconSize: [25, 41],
+      		iconAnchor: [12, 41],
+      		popupAnchor: [1, -34],
+      		shadowSize: [41, 41]
+    	})
+  	}).addTo(map);
       const popupHTML = `
         <div class="popup-content" style="text-align:center;">
           <img class="popup-img" src="${edificio.imagem}" alt="${edificio.nome}" style="width:200px;border-radius:8px;">
