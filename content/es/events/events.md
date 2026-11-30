@@ -123,4 +123,4 @@ Y para celebrar este hito, nuestro próximo encuentro tendrá lugar donde todo c
 
 ¡Nos vemos en Uruguay!
 
-*Más detalles en breve*
+**Más detalles en breve**
