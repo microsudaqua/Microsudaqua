@@ -44,23 +44,16 @@ subtitle = "Brasil"
 
 [advanced]
  # Custom CSS. 
- css_style = """
-.article-container img {
-  width: 100vw !important;
-  max-width: 100vw !important;
-  height: auto !important;
-  display: block;
-  margin-left: calc(50% - 50vw) !important;
-  margin-right: calc(50% - 50vw) !important;
-}
-"""
+ css_style = ""
  
  # CSS class.
  css_class = ""
 
 +++
 
-{{< figure library="true" src="BroaMO.jpg" title=" " lightbox="true" >}}
+<div class="imagem-full">
+  <img src="/img/BroaMO.jpg" alt="BroaMO - Observatório Microbiano na Represa do Broa">
+</div>
 > *Crédito: Israel Cassiano de Oliveira*
 
 
