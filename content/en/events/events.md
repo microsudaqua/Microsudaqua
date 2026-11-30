@@ -59,9 +59,8 @@ title = "Events"
 
 {{< figure library="true" src="2017.jpeg" title=" " lightbox="true" >}}
 
-*Description*
-
 {{% staticref "files/libro_2017.pdf" "newtab" %}}Abstracts{{% /staticref %}}
+
 
 ## **II Workshop of the collaborative Network on Aquatic Microbial Ecology in Latin America**
 
@@ -71,15 +70,12 @@ title = "Events"
 
 {{< figure library="true" src="2019.jpg" title=" " lightbox="true" >}}
 
-*Description*
-
 {{% staticref "files/libro_2019.pdf" "newtab" %}}Abstracts{{% /staticref %}}
+
 
 ## **Virtual Workshop of the collaborative Network on Aquatic Microbial Ecology in Latin America**
 
 *Date*: October 21 to 22, 2021
-
-*Description*
 
 {{% staticref "files/libro_virtual_2021.pdf" "newtab" %}}Abstracts{{% /staticref %}}
 
@@ -92,8 +88,6 @@ title = "Events"
 
 {{< figure library="true" src="2022.jpg" title=" " lightbox="true" >}}
 
-*Description*
-
 {{% staticref "files/libro_2022.pdf" "newtab" %}}Abstracts{{% /staticref %}}
 
 
@@ -105,8 +99,27 @@ title = "Events"
 
 {{< figure library="true" src="2024.jpg" title=" " lightbox="true" >}}
 
-*Description*
-
 {{% staticref "files/libro_2024.pdf" "newtab" %}}Abstracts{{% /staticref %}}
 
 
+## **V Workshop of the collaborative Network on Aquatic Microbial Ecology in Latin America**
+
+*Date*: November 23 to 17, 2026
+
+*Local*: São Leopoldo - RS, Brazil
+
+{{< figure library="true" src="2026.jpg" title=" " lightbox="true" >}}
+
+{{% staticref "files/" "newtab" %}}Abstracts{{% /staticref %}}
+
+## Next meeting
+
+In 2027, the Network celebrates its 10th anniversary!
+
+A decade of meetings, science, and many shared stories.
+
+And to celebrate this milestone, our next meeting will take place where it all began.
+
+See you in Uruguay!
+
+**More details to come**
