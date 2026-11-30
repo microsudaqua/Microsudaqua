@@ -111,3 +111,15 @@ title = "Eventos"
 {{< figure library="true" src="2026.jpg" title=" " lightbox="true" >}}
 
 {{% staticref "files/" "newtab" %}}Libro de Resúmenes{{% /staticref %}}
+
+
+## Próximo encuentro
+
+¡En 2027, la Red cumple 10 años! 
+
+Una década de encuentros, ciencia y muchas historias compartidas
+Y para celebrar este hito, nuestro próximo encuentro tendrá lugar donde todo comenzó
+
+¡Nos vemos en Uruguay!
+
+*Más detalles en breve*
