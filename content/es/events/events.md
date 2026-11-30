@@ -104,7 +104,7 @@ title = "Eventos"
 
 ## **V Taller de la Red colaborativa en Ecología Microbiana Acuática en América Latina (µSudAqua)**
 
-*Fecha*: 23 de noviembre al 27 de noviembre de 2026
+*Fecha*: 23 al 27 de noviembre de 2026
 
 *Local*: São Leopoldo - RS, Brasil
 
