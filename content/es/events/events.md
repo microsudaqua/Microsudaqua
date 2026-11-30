@@ -58,9 +58,6 @@ title = "Eventos"
 
 {{< figure library="true" src="2017.jpeg" title=" " lightbox="true" >}}
 
-
-*Descripción*
-
 {{% staticref "files/libro_2017.pdf" "newtab" %}}Libro de Resúmenes{{% /staticref %}}
 
 
@@ -73,8 +70,6 @@ title = "Eventos"
 
 {{< figure library="true" src="2019.jpg" title=" " lightbox="true" >}}
 
-*Descripción*
-
 {{% staticref "files/libro_2019.pdf" "newtab" %}}Libro de Resúmenes{{% /staticref %}}
 
 
@@ -82,9 +77,8 @@ title = "Eventos"
 
 *Fecha*: 21 al 22 de octubre de 2019
 
-*Descripción*
-
 {{% staticref "files/libro_virtual_2021.pdf" "newtab" %}}Libro de Resúmenes{{% /staticref %}}
+
 
 ## **III Taller de la Red colaborativa en Ecología Microbiana Acuática en América Latina (µSudAqua)**
 
@@ -94,13 +88,10 @@ title = "Eventos"
 
 {{< figure library="true" src="2022.jpg" title=" " lightbox="true" >}}
 
-*Descripción*
-
 {{% staticref "files/libro_2022.pdf" "newtab" %}}Libro de Resúmenes{{% /staticref %}}
 
 
 ## **IV Taller de la Red colaborativa en Ecología Microbiana Acuática en América Latina (µSudAqua)**
-
 
 *Fecha*: 28 de octubre al 1 de noviembre de 2024
 
@@ -108,7 +99,15 @@ title = "Eventos"
 
 {{< figure library="true" src="2024.jpg" title=" " lightbox="true" >}}
 
-*Descripción*
-
 {{% staticref "files/libro_2024.pdf" "newtab" %}}Libro de Resúmenes{{% /staticref %}}
 
+
+## **V Taller de la Red colaborativa en Ecología Microbiana Acuática en América Latina (µSudAqua)**
+
+*Fecha*: 23 de noviembre al 27 de noviembre de 2026
+
+*Local*: São Leopoldo - RS, Brasil
+
+{{< figure library="true" src="2026.jpg" title=" " lightbox="true" >}}
+
+{{% staticref "files/" "newtab" %}}Libro de Resúmenes{{% /staticref %}}
