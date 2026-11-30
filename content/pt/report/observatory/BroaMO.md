@@ -44,7 +44,16 @@ subtitle = "Brasil"
 
 [advanced]
  # Custom CSS. 
- css_style = ""
+ css_style = """
+.article-container img {
+  width: 100vw !important;
+  max-width: 100vw !important;
+  height: auto !important;
+  display: block;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+}
+"""
  
  # CSS class.
  css_class = ""
