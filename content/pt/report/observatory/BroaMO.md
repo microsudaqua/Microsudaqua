@@ -43,28 +43,15 @@ subtitle = "Brasil"
   padding = ["20px", "0", "20px", "0"]
 
 [advanced]
-css_style = """
-.imagem-full {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-}
-
-.imagem-full img {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0;
-  padding: 0;
-}
-"""
-css_class = ""
+ # Custom CSS. 
+ css_style = ""
+ 
+ # CSS class.
+ css_class = ""
 
 +++
 
-<div class="imagem-full">
-  <img src="/img/BroaMO.jpg" alt="BroaMO - Observatório Microbiano na Represa do Broa">
-</div>
+{{< figure library="true" src="BroaMO.jpg" title=" " lightbox="true" >}}
 > *Crédito: Israel Cassiano de Oliveira*
 
 
