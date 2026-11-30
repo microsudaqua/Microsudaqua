@@ -8,8 +8,8 @@ active = true  # Activate this widget? true/false
 weight = 120 # Order that this section will appear.
 
 
-title = "BroaMO - Observatório Microbiano do Broa"
-subtitle = "Brasil"
+title = " "
+subtitle = ""
 
 [design]
   # Choose how many columns the section has. Valid values: 1 or 2.
@@ -54,6 +54,7 @@ subtitle = "Brasil"
 {{< figure library="true" src="BroaMO.jpg" title="BroaMO - Observatório Microbiano do Broa" lightbox="true" >}}
 > *Crédito: Israel Cassiano de Oliveira*
 
+**País:** Brasil
 
 **Coordenadas:** 22° 11′ S, 47° 53′ W
 
