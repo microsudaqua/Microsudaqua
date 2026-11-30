@@ -45,7 +45,7 @@
 
 [[pt.menu.main]]
   name = "Observatórios"
-  url = "groups/#observatory"
+  url = "groups/observatory"
   weight = 21
   parent = "groups"
   
