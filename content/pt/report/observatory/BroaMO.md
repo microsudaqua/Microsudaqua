@@ -8,7 +8,7 @@ active = true  # Activate this widget? true/false
 weight = 120 # Order that this section will appear.
 
 
-title = "BroaMO - Observatório Microbiano na Represa do Broa"
+title = "BroaMO - Observatório Microbiano do Broa"
 subtitle = "Brasil"
 
 [design]
@@ -51,7 +51,7 @@ subtitle = "Brasil"
 
 +++
 
-{{< figure library="true" src="BroaMO.jpg" title=" " lightbox="true" >}}
+{{< figure library="true" src="BroaMO.jpg" title="BroaMO - Observatório Microbiano do Broa" lightbox="true" >}}
 > *Crédito: Israel Cassiano de Oliveira*
 
 
