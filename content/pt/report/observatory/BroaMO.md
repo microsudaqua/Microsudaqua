@@ -75,7 +75,7 @@ subtitle = ""
 **Ecoregião:** Cerrado, Mata Atlântica
 
 
-**Impacto principal:** Disturbios antropogênicos locais (Recreação, criação, esgoto)
+**Impacto principal:** Distúrbios antropogênicos locais (Recreação, criação, esgoto)
 
 
 **Descrição**
