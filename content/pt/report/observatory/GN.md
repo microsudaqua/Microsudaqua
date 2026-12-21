@@ -8,8 +8,8 @@ active = true  # Activate this widget? true/false
 weight = 120 # Order that this section will appear.
 
 
-title = "SAMO - Observatório Microbiano no Atlântico Sul"
-subtitle = "Argentina"
+title = ""
+subtitle = ""
 
 [design]
   # Choose how many columns the section has. Valid values: 1 or 2.
@@ -51,9 +51,16 @@ subtitle = "Argentina"
 
 +++
 
-{{< figure library="true" src="GN_cut.jpg" title=" " lightbox="true" >}}
-> *Crédito:*
+<div style="width: 100vw; position: relative; left: 50%; margin-left: -50vw; margin-right: -50vw;">
+  <img src="/img/GN_cut.jpg" 
+       alt="Broa Microbial Observatory"
+       style="display: block; width: 100%; max-width: none; height: auto; margin: 0; padding: 0;">
+</div>
 
+
+## GN - Observatório Microbiano Golfo Nuevo (Punta Este)
+
+> *Crédito:*
 
 **Coordenadas:** 34° 37′ S, 54° 17′ W
 
