@@ -68,7 +68,7 @@
         coords: [-34.87583333, -54.50638889],
         url: "https://microsudaqua.netlify.app/pt/report/observatory/samo/",
         imagem: "/img/imagem.jpg",
-	cor:"blue"
+	cor:"green"
       },
       {
         nome: "Broa Microbial Observatory - BroaMO",
@@ -163,6 +163,7 @@ edificios.forEach(edificio => {
     	icon: L.icon({
       	iconUrl: edificio.cor === "red"
         	? "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-red.png"
+		: "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-green.png",
         	: "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-blue.png",
 
       		shadowUrl: "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png",
