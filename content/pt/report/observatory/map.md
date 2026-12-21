@@ -53,4 +53,4 @@ subtitle = "Mapa Interativo"
 
 Clique no pino para mais informações sobre cada sítio
 
-<iframe src="/map/map.html" width="100%" height="800" style="border:none;"></iframe>
+<iframe src="/map/map_pt.html" width="100%" height="800" style="border:none;"></iframe>
