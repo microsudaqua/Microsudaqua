@@ -51,25 +51,29 @@ subtitle = "Argentina"
 
 +++
 
-{{< figure library="true" src="imagem.jpg" title=" " lightbox="true" >}}
+{{< figure library="true" src="GN_cut.jpg" title=" " lightbox="true" >}}
 > *Crédito:*
 
 
 **Coordenadas:** 34° 37′ S, 54° 17′ W
 
-**Tempo ativo:** Janeiro/2018 -- *atualmente*
+**Tempo ativo:** Agosto/2021 -- *atualmente*
 
 **Coleta:** mensal
 
-**Ambiente:** Costeiro, Oceano Atlântico
+**Ambiente:** Marinho costeiro, Oceano Atlântico
 
-**Ecoregião:** Pampa
+**Ecoregião:** Golfos da Patagônia setentrional/ Praias e pântanos da costa patagônica
 
 
-**Impacto principal:** Disturbios antropogênicos locais (descarga de nutrientes, fertilizantes e pesticidas, atividades marinhas, turismo)
+**Impacto principal:** Mudanças climáticas, espécies invasoras
 
 
 **Descrição**
 
 
 *Referências*
+
+Fermani, P., Martyniuk, N., Saraceno, M., Gerea, M., Sabio, C., Schiaffino, M. R., ... & Graziano, M. (2024). A Latin American network of microbial observatories for monitoring aquatic ecosystems. Ecología Austral, 34(3), 633-643
+
+Lozada, M., Zabala, M. S., García, P. E., Diéguez, M. C., Bigatti, G., Fermani, P., ... & Dionisi, H. M. (2022). Microbial assemblages associated with the invasive kelp Undaria pinnatifida in Patagonian coastal waters: Structure and alginolytic potential. Science of the Total Environment, 830, 154629
