@@ -8,8 +8,8 @@ active = true  # Activate this widget? true/false
 weight = 120 # Order that this section will appear.
 
 
-title = "SAMO - Observatório Microbiano no Atlântico Sul"
-subtitle = "Argentina"
+title = " "
+subtitle = " "
 
 [design]
   # Choose how many columns the section has. Valid values: 1 or 2.
@@ -51,25 +51,44 @@ subtitle = "Argentina"
 
 +++
 
-{{< figure library="true" src="imagem.jpg" title=" " lightbox="true" >}}
-> *Crédito:*
+<div style="width: 100vw; position: relative; left: 50%; margin-left: -50vw; margin-right: -50vw;">
+  <img src="/img/GO_cut.jpg" 
+       alt="Broa Microbial Observatory"
+       style="display: block; width: 100%; max-width: none; height: auto; margin: 0; padding: 0;">
+</div>
 
 
-**Coordenadas:** 34° 37′ S, 54° 17′ W
+## GO - Observatório Microbiano da Laguna de Gómez
 
-**Tempo ativo:** Janeiro/2018 -- *atualmente*
+> *Crédito: Gobierno de Junín, provincia de Buenos Aires, Argentina*
+
+**País:** Argentina
+
+**Coordenadas:** 34° 39′ S, 61° 1′ W
+
+**Altitude** 73 metros acima do nível do mar
+
+**Tempo ativo:** Outubro/2012 -- Outubro/2022
 
 **Coleta:** mensal
 
-**Ambiente:** Costeiro, Oceano Atlântico
+**Ambiente:** Laguna salobra
 
 **Ecoregião:** Pampa
 
 
-**Impacto principal:** Disturbios antropogênicos locais (descarga de nutrientes, fertilizantes e pesticidas, atividades marinhas, turismo)
+**Impacto principal:** Distúrbios antropogênicos locais (Recreação, pecuária e agricultura)
 
 
 **Descrição**
 
 
 *Referências*
+
+Quirós, R., A. M. Rennella, M. Boveri, J. J. Rosso y A. Sosnovsky. Factores que afectan la estructura y el funcionamiento de las lagunas pampeanas. Ecología Austral, 12(2): 175–185. 2002.
+
+Rennella, A. M. y R. Quirós. The effects of hydrology on plankton biomass in shallow lakes of the Pampa Plain. Hydrobiologia, 556(1): 181–191. 2006.
+
+Ringuelet, R. A., A. Salibián, E. Claverie y S. Ilhero. Limnología química de las lagunas pampásicas (Provincia de Buenos Aires). Physis, 27(74): 201–221. 1967.
+
+Rosso, J. J. y R. Quirós. Interactive effects of abiotic, hydrological and anthropogenic factors on fish abundance and distribution in natural run-of-the-river shallow lakes. River Research and Applications, 26(6): 713–733. 2009.
