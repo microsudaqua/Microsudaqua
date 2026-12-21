@@ -66,7 +66,7 @@ subtitle = " "
 
 **Coordenadas:** 34° 39′ S, 61° 1′ W
 
-**Altitude** 73 metros acima do nível do mar
+**Altitude:** 73 metros acima do nível do mar
 
 **Tempo ativo:** Outubro/2012 -- Outubro/2022
 
