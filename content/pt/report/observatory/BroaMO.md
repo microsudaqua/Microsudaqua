@@ -53,7 +53,7 @@ subtitle = ""
 
 <div style="width: 100vw; position: relative; left: 50%; margin-left: -50vw; margin-right: -50vw;">
   <img src="/img/BroaMO_cut.jpg" 
-       alt="Broa Microbial Observatory"
+       alt=""
        style="display: block; width: 100%; max-width: none; height: auto; margin: 0; padding: 0;">
 </div>
 

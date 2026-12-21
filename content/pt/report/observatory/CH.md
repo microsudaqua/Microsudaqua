@@ -8,8 +8,8 @@ active = true  # Activate this widget? true/false
 weight = 120 # Order that this section will appear.
 
 
-title = "SAMO - Observatório Microbiano no Atlântico Sul"
-subtitle = "Argentina"
+title = ""
+subtitle = ""
 
 [design]
   # Choose how many columns the section has. Valid values: 1 or 2.
@@ -51,22 +51,31 @@ subtitle = "Argentina"
 
 +++
 
-{{< figure library="true" src="imagem.jpg" title=" " lightbox="true" >}}
-> *Crédito:*
+<div style="width: 100vw; position: relative; left: 50%; margin-left: -50vw; margin-right: -50vw;">
+  <img src="/img/imagem.jpg" 
+       alt=""
+       style="display: block; width: 100%; max-width: none; height: auto; margin: 0; padding: 0;">
+</div>
 
+
+## CH - Observatório Microbiano da Laguna de Chascomús
+
+> *Crédito: *
+
+**País:** Argentina
 
 **Coordenadas:** 34° 37′ S, 54° 17′ W
 
-**Tempo ativo:** Janeiro/2018 -- *atualmente*
+**Tempo ativo:**  -- *atualmente*
 
-**Coleta:** mensal
+**Coleta:** 
 
-**Ambiente:** Costeiro, Oceano Atlântico
+**Ambiente:** Costeiro
 
-**Ecoregião:** Pampa
+**Ecoregião:** 
 
 
-**Impacto principal:** Disturbios antropogênicos locais (descarga de nutrientes, fertilizantes e pesticidas, atividades marinhas, turismo)
+**Impacto principal:** 
 
 
 **Descrição**
