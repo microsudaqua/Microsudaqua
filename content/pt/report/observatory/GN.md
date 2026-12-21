@@ -60,7 +60,9 @@ subtitle = ""
 
 ## GN - Observatório Microbiano Golfo Nuevo (Punta Este)
 
-> *Crédito:*
+> *Crédito: Paulina Fermani*
+
+**País:** Argentina
 
 **Coordenadas:** 34° 37′ S, 54° 17′ W
 
