@@ -51,9 +51,18 @@ subtitle = "Uruguai"
 
 +++
 
-{{< figure library="true" src="imagem.jpg" title=" " lightbox="true" >}}
-> *Crédito:*
+<div style="width: 100vw; position: relative; left: 50%; margin-left: -50vw; margin-right: -50vw;">
+  <img src="/img/imagem.jpg" 
+       alt=""
+       style="display: block; width: 100%; max-width: none; height: auto; margin: 0; padding: 0;">
+</div>
 
+
+## CH - Observatório Microbiano da Laguna de Chascomús
+
+> *Crédito: *
+
+**País:** Uruguai
 
 **Coordenadas:** 34° 37′ S, 54° 17′ W
 
@@ -64,7 +73,6 @@ subtitle = "Uruguai"
 **Ambiente:** Costeiro, Oceano Atlântico
 
 **Ecoregião:** Pampa
-
 
 **Impacto principal:** Disturbios antropogênicos locais (descarga de nutrientes, fertilizantes e pesticidas, atividades marinhas, turismo)
 

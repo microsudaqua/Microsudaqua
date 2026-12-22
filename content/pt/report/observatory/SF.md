@@ -8,8 +8,8 @@ active = true  # Activate this widget? true/false
 weight = 120 # Order that this section will appear.
 
 
-title = "SAMO - Observatório Microbiano no Atlântico Sul"
-subtitle = "Argentina"
+title = ""
+subtitle = ""
 
 [design]
   # Choose how many columns the section has. Valid values: 1 or 2.
@@ -51,22 +51,31 @@ subtitle = "Argentina"
 
 +++
 
-{{< figure library="true" src="imagem.jpg" title=" " lightbox="true" >}}
-> *Crédito:*
+<div style="width: 100vw; position: relative; left: 50%; margin-left: -50vw; margin-right: -50vw;">
+  <img src="/img/imagem.jpg" 
+       alt=""
+       style="display: block; width: 100%; max-width: none; height: auto; margin: 0; padding: 0;">
+</div>
 
 
-**Coordenadas:** 34° 37′ S, 54° 17′ W
+## SF - Observatório Microbiano no Riacho San Francisco 
 
-**Tempo ativo:** Janeiro/2018 -- *atualmente*
+> *Crédito: *
+
+**País:** Argentina
+
+**Coordenadas:** 34° 48′ 44" S, 58° 21′ 22" W
+
+**Tempo ativo:** Junho/2022 -- *atualmente*
 
 **Coleta:** mensal
 
-**Ambiente:** Costeiro, Oceano Atlântico
+**Ambiente:** riacho urbano, água doce
 
 **Ecoregião:** Pampa
 
 
-**Impacto principal:** Disturbios antropogênicos locais (descarga de nutrientes, fertilizantes e pesticidas, atividades marinhas, turismo)
+**Impacto principal:** Disturbios antropogênicos locais (efluentes de esgoto e pluviais, resíduos, urbanização)
 
 
 **Descrição**
@@ -74,3 +83,10 @@ subtitle = "Argentina"
 
 *Referências*
 
+Efron, S.T., Aquino, J., de Cabo, L., dos Santos Afonso, M. & Graziano, M. (2014). Evaluación de la capacidad de auto-depuración de un arroyo urbano y el uso de macrófitas nativas como estrategia de restauración. Biología Acuática, 30: 275–285.
+
+Gomez, B.M., Diaz, N.S., Saraceno, M., Sinistro, R. & Graziano, M. (2025). Quantifying the benefits of nature-based solutions in urban drainage on headwater stream water quality. Journal of Environmental Management, 385: 125363. https://doi.org/10.1016/j.jenvman.2025.125363
+
+Gomez Lugo, S., Gomez, B.M. & Graziano, M. (2026). Restoring streams, reshaping work: insights from Participatory Action Research in informal urban areas. Restoration Ecology, 34(3): e70269. https://doi.org/10.1111/rec.70269
+
+Saraceno, M., Frankel, N. & Graziano, M. (2026). Faecal bacteria are governed by distinct assembly processes within the bacterioplankton of an urban stream network. Environmental Microbiology, 28(10): e70456. https://doi.org/10.1111/1462-2920.70456

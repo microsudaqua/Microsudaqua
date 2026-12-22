@@ -70,7 +70,7 @@ subtitle = ""
 
 **Coleta:** 
 
-**Ambiente:** Costeiro
+**Ambiente:**
 
 **Ecoregião:** 
 

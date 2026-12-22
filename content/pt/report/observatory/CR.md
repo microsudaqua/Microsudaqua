@@ -62,7 +62,7 @@ subtitle = ""
 
 > *Crédito: *
 
-**País:** Argentina
+**País:** Costa Rica
 
 **Coordenadas:** ° ′ S, ° ′ W
 
