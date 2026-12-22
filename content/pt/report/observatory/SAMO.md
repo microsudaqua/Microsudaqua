@@ -8,8 +8,8 @@ active = true  # Activate this widget? true/false
 weight = 120 # Order that this section will appear.
 
 
-title = "SAMO - Observatório Microbiano no Atlântico Sul"
-subtitle = "Uruguai"
+title = ""
+subtitle = ""
 
 [design]
   # Choose how many columns the section has. Valid values: 1 or 2.
@@ -58,7 +58,7 @@ subtitle = "Uruguai"
 </div>
 
 
-## CH - Observatório Microbiano da Laguna de Chascomús
+## SAMO - Observatório Microbiano no Atlântico Sul
 
 > *Crédito: *
 
