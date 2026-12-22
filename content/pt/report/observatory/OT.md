@@ -66,7 +66,7 @@ subtitle = ""
 
 **Coordenadas:** ° ′ S, ° ′ W
 
-**Tempo ativo:** Janeiro/2018 -- *atualmente*
+**Tempo ativo:** Janeiro/1971 -- *atualmente*
 
 **Coleta:** 
 

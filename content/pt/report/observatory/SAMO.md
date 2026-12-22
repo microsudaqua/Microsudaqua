@@ -74,7 +74,7 @@ subtitle = ""
 
 **Ecoregião:** Pampa
 
-**Impacto principal:** Disturbios antropogênicos locais (descarga de nutrientes, fertilizantes e pesticidas, atividades marinhas, turismo)
+**Impacto principal:** Distúrbios antropogênicos locais (descarga de nutrientes, fertilizantes e pesticidas, atividades marinhas, turismo)
 
 
 **Descrição**

@@ -75,11 +75,12 @@ subtitle = ""
 **Ecoregião:** Pampa
 
 
-**Impacto principal:** Disturbios antropogênicos locais (efluentes de esgoto e pluviais, resíduos, urbanização)
+**Impacto principal:** Distúrbios antropogênicos locais (efluentes de esgoto e pluviais, resíduos, urbanização)
 
 
 **Descrição**
 
+O Observatório Microbiano do riacho San Francisco (SF) foi estabelecido em um sistema lótico de baixa declividade, típico da região pampeana e integrante do sistema de bacias da Zona Sul da Área Metropolitana de Buenos Aires (AMBA), na localidade de Claypole (Almirante Brown). Sua vazão de base varia entre 20 e 80 L/s aliada a um aporte constante de efluentes pluviais e domésticos, resulta em uma elevada contaminação orgânica. O local estudado situa-se na interseção da rua Sarratea com a rua Italia, que corre paralelamente ao leito. Nesse setor, o riacho apresenta margens degradadas e acúmulo de resíduos, tendo sido palco de iniciativas comunitárias, acadêmicas e técnicas voltadas à recuperação dos espaços fluvial e ribeirinho, bem como à mitigação de inundações. O riacho tem sido objeto de estudos sobre sua capacidade de autodepuração e o uso de macrófitas nativas para sua restauração (Efron et al., 2014), benefícios de soluções baseadas na natureza na drenagem urbana (Gomez et al., 2025), desenvolvimento de rolos vegetados projetados em conjunto com trabalhadores de uma organização comunitária (Gomez Lugo et al., 2026) e processos que estruturam as comunidades de bactérias fecais e não fecais na rede hídrica (Saraceno et al., 2026). Desde junho de 2022, são realizadas coletas mensais, gerando uma série de dados ambientais e sobre comunidades bacterianas (por meio de sequenciamento do gene 16S rRNA e citometria de fluxo). O local funciona, ainda, como um espaço de validação tecnológica em campo (biofiltros para a mitigação de efluentes domésticos e propagação de macrófitas nativas, vinculada ao viveiro local), de codesign territorial e de formação de estudantes, em articulação com o Galpão Cultural de Claypole, a Cooperativa de Trabalho Reverdecer Ltda., o Projeto Hábitat Claypole e equipes do CONICET, da FCEN-UBA (IEGEBA) e do INA. Entre os principais desafios estão: as cheias decorrentes de chuvas intensas, a gestão de resíduos e as pressões sobre a margem do curso d'água, além da coordenação logística entre o trabalho de campo, o viveiro e os laboratórios.
 
 *Referências*
 
