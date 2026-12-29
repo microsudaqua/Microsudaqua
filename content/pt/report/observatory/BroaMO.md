@@ -107,20 +107,20 @@ Recentemente, a análise de dados de contagem do zooplâncton e fitoplâncton pe
 </div>
 
   <div style="text-align: center; width: 200px;">
-    <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
-      <img src="/img/Planctopolis.jpg" alt="Planctópolis" style="height: 120px; width: auto;">
+    <a href="https://www.lmpb.ufscar.br/catalogo/" target="_blank">
+      <img src="/img/catalogo.jpg" alt="Catalogo" style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	Planctópolis: explore a biodiversidade planctônica do Broa em um mapa interativo
+	Catálogo de Plâncton do Broa
     </p>  
 </div>
 
   <div style="text-align: center; width: 200px;">
-    <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
-      <img src="/img/Planctopolis.jpg" alt="Planctópolis" style="height: 120px; width: auto;">
+    <a href="https://www.lmpb.ufscar.br/max/" target="_blank">
+      <img src="/img/max.jpg" alt="Max Plancton" style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	Planctópolis: explore a biodiversidade planctônica do Broa em um mapa interativo
+	Max e sua turma descobrindo o mar
     </p>
   </div>
 
