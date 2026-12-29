@@ -90,6 +90,14 @@ O observatório tornou-se também um espaço de treinamento para estudantes de i
 
 Ao longo dos anos, alguns desafios incluíram a manutenção da rotina de amostragem durante a pandemia de COVID-19 e o gerenciamento do processamento das amostras, especialmente quando envolve o uso de equipamentos mantidos por outros centros de pesquisa.
 
+Recentemente, a análise de dados de contagem do zooplâncton e fitoplâncton permitiram 
+
+
+**Veja também**
+
+<a href="https://www.lmpb.ufscar.br/BroaMO/" target="_blank">
+  {{< figure library="true" src="lmpb.jpg" title="O Laboratório de Processos Microbianos e Biodiversidade mantém um descrição detalhada do Observatório" lightbox="false" >}}
+</a>
 
 
 *Referência*
