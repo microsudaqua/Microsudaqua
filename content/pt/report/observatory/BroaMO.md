@@ -95,9 +95,54 @@ Recentemente, a análise de dados de contagem do zooplâncton e fitoplâncton pe
 
 **Veja também**
 
-<a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
-  {{< figure library="true" src="Planctopolis.jpg" title="Planctópolis: explore a biodivercidade planctônica do Broa em um mapa interativo" lightbox="false" >}}
-</a>
+<div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+
+<!-- IMAGEM 1 -->
+  <figure style="text-align: center; margin: 0;">
+
+    <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
+      <img src="/img/Planctopolis.jpg"
+           alt=" "
+           style="height: 120px; width: auto;">
+    </a>
+
+    <figcaption>
+      Planctópolis: explore a biodivercidade planctônica do Broa em um mapa interativo
+    </figcaption>
+
+  </figure>
+
+<!-- IMAGEM 2 -->
+  <figure style="text-align: center; margin: 0;">
+
+    <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
+      <img src="/img/Planctopolis.jpg"
+           alt=" "
+           style="height: 120px; width: auto;">
+    </a>
+
+    <figcaption>
+      Planctópolis: explore a biodivercidade planctônica do Broa em um mapa interativo
+    </figcaption>
+
+  </figure>
+
+<!-- IMAGEM 3 -->
+  <figure style="text-align: center; margin: 0;">
+
+    <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
+      <img src="/img/Planctopolis.jpg"
+           alt=" "
+           style="height: 120px; width: auto;">
+    </a>
+
+    <figcaption>
+      Planctópolis: explore a biodivercidade planctônica do Broa em um mapa interativo
+    </figcaption>
+
+  </figure>
+
+</div>
 
 
 *Referência*
