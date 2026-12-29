@@ -95,7 +95,7 @@ Recentemente, a análise de dados de contagem do zooplâncton e fitoplâncton pe
 
 **Veja também**
 
-<div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+<div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
 
   <div style="text-align: center; width: 200px;">
     <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
