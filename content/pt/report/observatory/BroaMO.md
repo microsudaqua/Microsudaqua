@@ -101,7 +101,7 @@ Recentemente, a análise de dados de contagem do zooplâncton e fitoplâncton pe
     <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
       <img src="/img/Planctopolis.jpg" alt="Planctópolis" style="height: 120px; width: auto;">
     </a>
-    <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 8px;">
+    <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
 	Planctópolis: explore a biodiversidade planctônica do Broa em um mapa interativo
     </p>  
 </div>
