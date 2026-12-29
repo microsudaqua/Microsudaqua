@@ -84,7 +84,7 @@ subtitle = ""
 
 {{< figure library="true" src="U_pinnatifida.jpg" title=" " lightbox="true" >}}
 
-*Undaria pinnatifida*. FONTE: [Wikipedia](https://es.wikipedia.org/wiki/Undaria_pinnatifida)
+*Undaria pinnatifida*. FONTE DA IMAGEM: [Wikipedia](https://es.wikipedia.org/wiki/Undaria_pinnatifida)
 
 O observatório de Punta Este foi estabelecido em Agosto de 2021, logo após a pandemia de COVID-19. Naquele momento, e até os dias de hoje, amostragens mensais são realizadas ao longo dos anos, em duas profundidades costeiras, para avaliar a influência desta alga sobre as comunidades microbianas a ela associadas. É realizada coleta de água superficial e no fundo (aproximadamente 5 metros), onde está enraizada a macroalga. Também são mensurados parâmetros físico-químicos in situ, e se coleta água para a realização de diferentes medições ambientais, para determinar a concentração de nutrientes, matéria orgânica circundante e avaliar as comunidades microbianas. Durante estes anos foram apresentados trabalhos em congressos, publicados artigos científicos e de divulgação em diferentes mídias.
 
