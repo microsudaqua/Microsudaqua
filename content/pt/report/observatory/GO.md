@@ -58,7 +58,7 @@ subtitle = " "
 </div>
 
 
-## GO - Observatório Microbiano da Laguna de Gómez
+## GO - Observatório Microbiano da Laguna Gómez
 
 > *Crédito: Governo de Junín, província de Buenos Aires, Argentina*
 
