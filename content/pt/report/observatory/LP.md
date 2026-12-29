@@ -62,7 +62,7 @@ subtitle = ""
 
 > *Crédito: *
 
-**País:** Argentina
+**País:** México
 
 **Coordenadas:** 19° 39′ 59" N, 101° 33′ 49" W
 
