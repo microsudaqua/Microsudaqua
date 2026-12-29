@@ -90,10 +90,8 @@ O observatório tornou-se também um espaço de treinamento para estudantes de i
 
 Ao longo dos anos, alguns desafios incluíram a manutenção da rotina de amostragem durante a pandemia de COVID-19 e o gerenciamento do processamento das amostras, especialmente quando envolve o uso de equipamentos mantidos por outros centros de pesquisa.
 
-Recentemente, a análise de dados de contagem do zooplâncton e fitoplâncton permitiram 
 
-
-**Veja também**
+**Links relacionados**
 
 <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
 
