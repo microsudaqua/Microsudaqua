@@ -95,8 +95,8 @@ Recentemente, a análise de dados de contagem do zooplâncton e fitoplâncton pe
 
 **Veja também**
 
-<a href="https://www.lmpb.ufscar.br/BroaMO/" target="_blank">
-  {{< figure library="true" src="lmpb.jpg" title="O Laboratório de Processos Microbianos e Biodiversidade mantém um descrição detalhada do Observatório" lightbox="false" >}}
+<a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
+  {{< figure library="true" src="Planctopolis.jpg" title="Planctópolis: explore a biodivercidade planctônica do Broa em um mapa interativo" lightbox="false" >}}
 </a>
 
 
