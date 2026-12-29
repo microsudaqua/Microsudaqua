@@ -80,7 +80,17 @@ subtitle = ""
 
 **Descrição**
 
-O Observatório Microbiano de Broa (BroaMO) foi estabelecido em um pequeno reservatório raso, conhecido como Reservatório de Broa ou Represa do Lobo (47°53’44.2”W, 22°10’58.2”S). Esse reservatório foi formado pelo represamento de um curso d’água para atender às demandas locais de abastecimento de água, geração de energia e recreação. Devido à sua importância regional e à proximidade de alguns centros de pesquisa em ecologia e gestão ambiental, o local tem sido amplamente estudado desde a década de 1970 (e.g., Rocha and Matsumura-Tundisi 1976). No entanto, até então, não havia sediado um observatório microbiano de longo prazo. As coletas tiveram início em 15 de março de 2018, após a primeira chamada para o estabelecimento de observatórios, proposta pela rede μSudAqua no final de 2017. Desde então, as amostras vêm sendo coletadas mensalmente, resultando no acúmulo de um amplo conjunto de dados ambientais e microbianos. O observatório tornou-se também um espaço de treinamento para estudantes de iniciação científica e um ambiente para testar novas metodologias. Além disso, pesquisadores visitantes são regularmente convidados a participar das campanhas de amostragem e a interagir com os membros do laboratório. Ao longo dos anos, alguns desafios incluíram a manutenção da rotina de amostragem durante a pandemia de COVID-19 e o gerenciamento do processamento das amostras, especialmente quando envolve o uso de equipamentos mantidos por outros centros de pesquisa.
+O Observatório Microbiano de Broa (BroaMO) foi estabelecido em um pequeno reservatório raso, conhecido como Reservatório de Broa ou Represa do Lobo (47°53’44.2”W, 22°10’58.2”S). Esse reservatório foi formado pelo represamento de um curso d’água para atender às demandas locais de abastecimento de água, geração de energia e recreação. Formou-se ali, um lago raso, com profundidade máxima de 12 m e cerca de 7 km² de superfície, em uma região localizada a 710 m de altitude em relação ao nível do mar.
+
+Devido à sua importância regional e à proximidade de alguns centros de pesquisa em ecologia e gestão ambiental, o local tem sido amplamente estudado desde a década de 1970 (e.g., Rocha and Matsumura-Tundisi 1976). No entanto, até então, não havia sediado um observatório microbiano de longo prazo. As coletas tiveram início em 15 de março de 2018, após a primeira chamada para o estabelecimento de observatórios, proposta pela rede μSudAqua no final de 2017. Desde então, as amostras vêm sendo coletadas mensalmente, resultando no acúmulo de um amplo conjunto de dados ambientais e microbianos. 
+
+{{< figure library="true" src="lmpb.jpg" title="O Laboratório de Processos Microbianos e Biodiversidade mantém um descrição detalhada do Observatório, veja no [link](https://www.lmpb.ufscar.br/BroaMO/)" lightbox="true" >}}
+
+O observatório tornou-se também um espaço de treinamento para estudantes de iniciação científica e um ambiente para testar novas metodologias. Além disso, pesquisadores visitantes são regularmente convidados a participar das campanhas de amostragem e a interagir com os membros do laboratório. 
+
+Ao longo dos anos, alguns desafios incluíram a manutenção da rotina de amostragem durante a pandemia de COVID-19 e o gerenciamento do processamento das amostras, especialmente quando envolve o uso de equipamentos mantidos por outros centros de pesquisa.
+
+
 
 *Referência*
 
