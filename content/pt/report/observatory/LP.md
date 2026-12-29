@@ -58,7 +58,7 @@ subtitle = ""
 </div>
 
 
-## CH - Observatório Microbiano do Lago Patz
+## LP - Observatório Microbiano do Lago Patz
 
 > *Crédito: *
 
