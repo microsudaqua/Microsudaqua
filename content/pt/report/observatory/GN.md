@@ -82,17 +82,48 @@ subtitle = ""
 
 É comprovado que os ambientes costeiros são de extrema importância para o ser humano, principalmente pelos serviços ecossistêmicos que fornecem. Porém estes estão sendo cada vez mais afetados por perturbações de diversas fontes, tanto locais quanto globais. Na Patagônia, [*Undaria pinnatifida*](https://www.algaebase.org/search/species/detail/?species_id=z19ca3d5601782a9e), uma alga parda de grande tamanho oriunda da Ásia, invadiu várias zonas costeiras, estendendo-se rapidamente pela costa do Atlântico Sul. Esta alga constitui uma fonte importante de matéria orgânica, que se libera ao ambiente circundante em forma de exsudatos durante todo o ano, e massivamente durante sua senescência anual. No Golfo Novo, província de Chubut, *U. pinnatifida* alterou o ecossistema costeiro, modificando significativamente seu entorno e produzindo importantes danos ecológicos e econômicos (Lozada et al., 2022; Fermani et al., 2024).
 
-{{< figure library="true" src="U_pinnatifida.jpg" title="*Undaria pinnatifida*. crédito: María Soledad Zabala" lightbox="true" >}}
+{{< figure library="true" src="U_pinnatifida.jpg" title="*Undaria pinnatifida*. **crédito: María Soledad Zabala**" lightbox="true" >}}
 
 O observatório de Punta Este foi estabelecido em Agosto de 2021, logo após a pandemia de COVID-19. Mergulhando em apneia no fundo submarino, remando com pranchas de *stand-up*, e realizando analises no laboratório, a equipe é hoje formada por um grupo interdisciplinar de mulheres, incluindo as pesquisadoras Paulina Fermani, Mariana Lozada e María Soledad Zabala, a bolsista de doutorado Julieta Rodriguez Ambrogio e a profissional de apoio María Eugenia Segade, todas integrantes do Instituto de Biología de Organismos Marinos (IBIOMAR) do CCT CONICET–CENPAT.
 
-{{< figure library="true" src="cetaceo_GN.jpg" title=" A costa Argentina é caminho de migração de diversas espécies de cetáceos, que se deslocam em busca de águas mais quentes durante a época de procriação. crédito: María Soledad Zabala" lightbox="true" >}}
+{{< figure library="true" src="cetaceo_GN.jpg" title=" A costa Argentina é caminho de migração de diversas espécies de cetáceos, que se deslocam em busca de águas mais quentes durante a época de procriação. **crédito: María Soledad Zabala**" lightbox="true" >}}
 
 Naquele momento, e até os dias de hoje, amostragens mensais são realizadas ao longo dos anos, em duas profundidades costeiras, para avaliar a influência desta alga sobre as comunidades microbianas a ela associadas. É realizada coleta de água superficial e no fundo (aproximadamente 5 metros), onde está enraizada a macroalga. Também são mensurados parâmetros físico-químicos in situ, e se coleta água para a realização de diferentes medições ambientais, para determinar a concentração de nutrientes, matéria orgânica circundante e avaliar as comunidades microbianas. Durante estes anos foram apresentados trabalhos em congressos, publicados artigos científicos e de divulgação em diferentes mídias.
 
 Os principais desafios são poder realizar algumas das medições, que tem alto custo, assim como também continuar o observatório ao longo do tempo. Atualmente, várias investigadoras, uma bolsista de doutorado e uma técnica de apoio participam ativamente do projeto.
 
 **Links relacionados**
+
+<div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+
+  <div style="text-align: center; width: 200px;">
+    <a href="https://www.conicet.gov.ar/cientificas-del-micromundo-submarino-colaboran-con-la-red-microsudaqua/" target="_blank">
+      <img src="/img/imagem2.jpg" alt=" " style="height: 160px; width: auto;">
+    </a>
+    <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
+	 **CONICET:** Cientistas do micromundo submarino colaboram com a rede MicroSudAqua
+    </p>  
+</div>
+
+  <div style="text-align: center; width: 200px;">
+    <a href="https://www.elchubut.com.ar/puerto-madryn/2022-7-8-21-20-0-cientificas-del-cenpat-colaboran-con-la-red-microsudaqua" target="_blank">
+      <img src="/img/imagem2.jpg" alt=" " style="height: 160px; width: auto;">
+    </a>
+    <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
+	**El Chubut:** Cientistas do Cenpat colaboram com a rede MicroSudaqua
+    </p>  
+</div>
+
+  <div style="text-align: center; width: 200px;">
+    <a href="https://www.youtube.com/watch?v=R85yuecdZNw&t=2835s" target="_blank">
+      <img src="/img/imagem2.jpg" alt=" " style="height: 160px; width: auto;">
+    </a>
+    <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
+	Divulgação de atividades científicas dos grupos de trabalho da rede µSudAqua
+    </p>
+  </div>
+
+</div>
 
 
 
