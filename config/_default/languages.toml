@@ -50,7 +50,7 @@
   parent = "groups"
   
 [[pt.menu.main]]
-  name = "Estequimetria"
+  name = "Estequiometria"
   url = "groups/stoichiometry"
   weight = 22
   parent = "groups"
