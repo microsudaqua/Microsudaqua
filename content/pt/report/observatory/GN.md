@@ -101,7 +101,7 @@ Os principais desafios são poder realizar algumas das medições, que tem alto 
       <img src="/img/cinentificas_GN.jpg" alt=" " style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	 CONICET: Cientistas do micromundo submarino colaboram com a rede MicroSudAqua
+	 Noticias Conicet: "Cientistas do micromundo submarino colaboram com a rede MicroSudAqua"
     </p>  
 </div>
 
@@ -110,7 +110,7 @@ Os principais desafios são poder realizar algumas das medições, que tem alto 
       <img src="/img/cinentificas_GN2.jpg" alt=" " style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	El Chubut: Cientistas do Cenpat colaboram com a rede MicroSudaqua
+	Diario El Chubut: "Cientistas do Cenpat colaboram com a rede MicroSudaqua"
     </p>  
 </div>
 
@@ -119,7 +119,7 @@ Os principais desafios são poder realizar algumas das medições, que tem alto 
       <img src="/img/youtube.png" alt=" " style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	Divulgação de atividades científicas dos grupos de trabalho da rede µSudAqua
+	Divulgação de atividades científicas dos grupos de trabalho da rede
     </p>
   </div>
 
