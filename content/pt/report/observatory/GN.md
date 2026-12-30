@@ -58,13 +58,13 @@ subtitle = ""
 </div>
 
 
-## GN - Observatório Microbiano de Punta Este (Golfo Nuevo)
+## Observatório Microbiano de Punta Este, Golfo Nuevo (GN), Chubut, Patagônia Argentina
 
 > *Crédito: Paulina Fermani*
 
 **País:** Argentina
 
-**Coordenadas:** 34° 37′ S, 54° 17′ W
+**Coordenadas:** 42° 47′ S, 64° 57′ W
 
 **Tempo ativo:** Agosto/2021 -- *atualmente*
 
@@ -72,7 +72,7 @@ subtitle = ""
 
 **Ambiente:** Marinho costeiro, Oceano Atlântico
 
-**Ecoregião:** Golfos da Patagônia setentrional/ Praias e pântanos da costa patagônica
+**Ecoregião:** Golfos norte da Patagônia setentrional/ Praias e pântanos da costa patagônica
 
 
 **Impacto principal:** Mudanças climáticas, espécies invasoras
@@ -82,11 +82,18 @@ subtitle = ""
 
 É comprovado que os ambientes costeiros são de extrema importância para o ser humano, principalmente pelos serviços ecossistêmicos que fornecem. Porém estes estão sendo cada vez mais afetados por perturbações de diversas fontes, tanto locais quanto globais. Na Patagônia, [*Undaria pinnatifida*](https://www.algaebase.org/search/species/detail/?species_id=z19ca3d5601782a9e), uma alga parda de grande tamanho oriunda da Ásia, invadiu várias zonas costeiras, estendendo-se rapidamente pela costa do Atlântico Sul. Esta alga constitui uma fonte importante de matéria orgânica, que se libera ao ambiente circundante em forma de exsudatos durante todo o ano, e massivamente durante sua senescência anual. No Golfo Novo, província de Chubut, *U. pinnatifida* alterou o ecossistema costeiro, modificando significativamente seu entorno e produzindo importantes danos ecológicos e econômicos (Lozada et al., 2022; Fermani et al., 2024).
 
-{{< figure library="true" src="U_pinnatifida.jpg" title="*Undaria pinnatifida*. FONTE DA IMAGEM: [Wikipedia](https://es.wikipedia.org/wiki/Undaria_pinnatifida)" lightbox="true" >}}
+{{< figure library="true" src="U_pinnatifida.jpg" title="*Undaria pinnatifida*. crédito: María Soledad Zabala" lightbox="true" >}}
 
-O observatório de Punta Este foi estabelecido em Agosto de 2021, logo após a pandemia de COVID-19. Naquele momento, e até os dias de hoje, amostragens mensais são realizadas ao longo dos anos, em duas profundidades costeiras, para avaliar a influência desta alga sobre as comunidades microbianas a ela associadas. É realizada coleta de água superficial e no fundo (aproximadamente 5 metros), onde está enraizada a macroalga. Também são mensurados parâmetros físico-químicos in situ, e se coleta água para a realização de diferentes medições ambientais, para determinar a concentração de nutrientes, matéria orgânica circundante e avaliar as comunidades microbianas. Durante estes anos foram apresentados trabalhos em congressos, publicados artigos científicos e de divulgação em diferentes mídias.
+O observatório de Punta Este foi estabelecido em Agosto de 2021, logo após a pandemia de COVID-19. Mergulhando em apneia no fundo submarino, remando com pranchas de *stand-up*, e realizando analises no laboratório, a equipe é hoje formada por um grupo interdisciplinar de mulheres, incluindo as pesquisadoras Paulina Fermani, Mariana Lozada e María Soledad Zabala, a bolsista de doutorado Julieta Rodriguez Ambrogio e a profissional de apoio María Eugenia Segade, todas integrantes do Instituto de Biología de Organismos Marinos (IBIOMAR) do CCT CONICET–CENPAT.
+
+{{< figure library="true" src="cetaceo_GN.jpg" title=" A costa Argentina é caminho de migração de diversas espécies de cetáceos, que se deslocam em busca de águas mais quentes durante a época de procriação. crédito: María Soledad Zabala" lightbox="true" >}}
+
+Naquele momento, e até os dias de hoje, amostragens mensais são realizadas ao longo dos anos, em duas profundidades costeiras, para avaliar a influência desta alga sobre as comunidades microbianas a ela associadas. É realizada coleta de água superficial e no fundo (aproximadamente 5 metros), onde está enraizada a macroalga. Também são mensurados parâmetros físico-químicos in situ, e se coleta água para a realização de diferentes medições ambientais, para determinar a concentração de nutrientes, matéria orgânica circundante e avaliar as comunidades microbianas. Durante estes anos foram apresentados trabalhos em congressos, publicados artigos científicos e de divulgação em diferentes mídias.
 
 Os principais desafios são poder realizar algumas das medições, que tem alto custo, assim como também continuar o observatório ao longo do tempo. Atualmente, várias investigadoras, uma bolsista de doutorado e uma técnica de apoio participam ativamente do projeto.
+
+**Links relacionados**
+
 
 
 *Referências*
