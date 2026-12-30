@@ -98,25 +98,25 @@ Os principais desafios são poder realizar algumas das medições, que tem alto 
 
   <div style="text-align: center; width: 200px;">
     <a href="https://www.conicet.gov.ar/cientificas-del-micromundo-submarino-colaboran-con-la-red-microsudaqua/" target="_blank">
-      <img src="/img/imagem2.jpg" alt=" " style="height: 160px; width: auto;">
+      <img src="/img/cinentificas_GN.jpg" alt=" " style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	 **CONICET:** Cientistas do micromundo submarino colaboram com a rede MicroSudAqua
+	 CONICET: Cientistas do micromundo submarino colaboram com a rede MicroSudAqua
     </p>  
 </div>
 
   <div style="text-align: center; width: 200px;">
     <a href="https://www.elchubut.com.ar/puerto-madryn/2022-7-8-21-20-0-cientificas-del-cenpat-colaboran-con-la-red-microsudaqua" target="_blank">
-      <img src="/img/imagem2.jpg" alt=" " style="height: 160px; width: auto;">
+      <img src="/img/cinentificas_GN2.jpg" alt=" " style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	**El Chubut:** Cientistas do Cenpat colaboram com a rede MicroSudaqua
+	El Chubut: Cientistas do Cenpat colaboram com a rede MicroSudaqua
     </p>  
 </div>
 
   <div style="text-align: center; width: 200px;">
     <a href="https://www.youtube.com/watch?v=R85yuecdZNw&t=2835s" target="_blank">
-      <img src="/img/imagem2.jpg" alt=" " style="height: 160px; width: auto;">
+      <img src="/img/youtube.png" alt=" " style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
 	Divulgação de atividades científicas dos grupos de trabalho da rede µSudAqua
