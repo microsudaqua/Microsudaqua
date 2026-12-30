@@ -96,20 +96,20 @@ Ao longo dos anos, alguns desafios incluíram a manutenção da rotina de amostr
 <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
 
   <div style="text-align: center; width: 200px;">
-    <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
-      <img src="/img/Planctopolis.jpg" alt="Planctópolis" style="height: 160px; width: auto;">
-    </a>
-    <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
-	Planctópolis: explore a biodiversidade planctônica do Broa em um mapa interativo
-    </p>  
-</div>
-
-  <div style="text-align: center; width: 200px;">
     <a href="https://www.lmpb.ufscar.br/catalogo/" target="_blank">
       <img src="/img/catalogo.jpg" alt="Catalogo" style="height: 160px; width: auto;">
     </a>
     <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
 	Catálogo de Plâncton do Broa
+    </p>  
+</div>
+
+  <div style="text-align: center; width: 200px;">
+    <a href="https://www.lmpb.ufscar.br/planctopolis/" target="_blank">
+      <img src="/img/Planctopolis.jpg" alt="Planctopolis" style="height: 160px; width: auto;">
+    </a>
+    <p style="font-size: 12px; text-align: center; line-height: 1.3; margin-top: 2px;">
+	Planctópolis: explore a biodiversidade planctônica do Broa em um mapa interativo
     </p>  
 </div>
 
