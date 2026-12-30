@@ -58,7 +58,7 @@ subtitle = " "
 </div>
 
 
-## GO - Observatório Microbiano da Laguna Gómez
+## GO - Observatório Microbiano da Laguna de Gómez
 
 > *Crédito: Governo de Junín, província de Buenos Aires, Argentina*
 
@@ -82,7 +82,7 @@ subtitle = " "
 
 **Descrição**
 
-O observatório Microbiano LG foi estabelecido no extremo Leste da Laguna de Gómez, sobre um quebra-mar situado a aproximadamente 200 metros da costa (34°39'38.3" S, 61°1'25.4" O). Esta laguna rasa forma parte da bacia alta do rio Salado (provícia de Buenos Aires, Argentina), e apresenta uma importante relevância turística e recreativa a nível regional. No setor de amostragem se localiza o “Balneário Laguna Goméz”, dentro do Parque Natural municipal, onde se desenvolvem atividades recreativas de verão (como natação), e, durante grande parte do ano, esportes aquáticos e pesca esportiva. 
+O observatório Microbiano LG foi estabelecido no extremo Leste da Laguna de Gómez, sobre um quebra-mar situado a aproximadamente 200 metros da costa (34°39'38.3" S, 61°1'25.4" O). Esta laguna rasa forma parte da bacia alta do rio Salado (provícia de Buenos Aires, Argentina), e apresenta uma importante relevância turística e recreativa a nível regional. No setor de amostragem se localiza o “Balneário Laguna de Gómez”, dentro do Parque Natural municipal, onde se desenvolvem atividades recreativas de verão (como natação), e, durante grande parte do ano, esportes aquáticos e pesca esportiva. 
 
 Devido a sua facilidade de acesso e importância regional, a laguna foi previamente estudada em relação a suas características limnológicas e comunidades zooplanctônicas e piscícolas (por exemplo, Ringuelet et al. 1967; Quirós et al. 2002; Rennella y Quirós 2006; Rosso y Quirós 2009). No Entanto, até a criação deste observatório, não contava com um monitoramento microbiano de longo prazo. 
 
